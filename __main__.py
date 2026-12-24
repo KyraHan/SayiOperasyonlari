@@ -74,8 +74,16 @@ match CalcType:
 #Gerçekleştirilecek İşlem Kullanıcıya Gösterilir
 print("İşleminiz:", N1, CalcType, N2);
 
-# Kullanıcıdan İşlemin Sonucunu Tahmin Etmesi İstenir
-Guess, SuccessState = TryParse(input("Sonucu Tahmin Ediniz/Hesaplayınız:"));
+# Kullanıcıdan İşlemin Sonucunu Tahmin Etmesi İstenir, 3 Hakkı Vardır
+for i in range(3):
+    Guess, SuccessState = TryParse(input("Sonucu Tahmin Ediniz/Hesaplayınız:"))
+
+    if Guess == Result:
+        print("Tebrikler Doğru Cevap!")
+        break
+    else:
+        print("Yanlış Cevap!")
+        print("Kalan Hak:", 2 - i)
 
 # Kullanıcı Tahmini İle Gerçek Sonuç Karşılaştırılır
 if Guess == Result:

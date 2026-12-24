@@ -16,6 +16,7 @@ Kullanıcı İlk Olarak Tek Veya Çift Sayı Modunu Seçer Ardından İki Sayı 
 - Geliştirme Ve Hata Ayıklama Modu
 - Sayısal Veri Dönüştürme Kontrolü
 - Sıfıra Bölme Kontrolü
+- Kullanıcıya 3 Hak
 
 ## Kullanılan Teknolojiler
 
@@ -63,6 +64,8 @@ Geliştirme Modu `DevMode` Değişkeni Üzerinden Kontrol Edilir
 
 `False` Değeri Hata Ayıklama Mesajlarını Devre Dışı Bırakır
 
-##Bu Kodu Gitte Bulabilirsiniz https://github.com/KyraHan/SayiOperasyonlari
+## Bu Kodu Gitte Bulabilirsiniz https://github.com/KyraHan/SayiOperasyonlari
+
 !AI Tarafından Geliştirilmemiştir
+
 Bu Bir Proje Ödevidir
